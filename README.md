@@ -32,7 +32,7 @@ You walk away with a working agent you can run with `uv run <your-agent>.py`.
 
 ## Example
 
-`examples/research-agent/` is a complete agent built by this skill — a research agent that takes a topic, searches the web, and produces a structured briefing. ~80 lines of Python.
+`examples/research-agent/` is a research agent that takes a topic, searches the web, and produces a structured briefing. ~80 lines of Python, one dependency.
 
 ```bash
 cd examples/research-agent
@@ -56,5 +56,3 @@ The skill picks the right tier based on what your agent needs:
 | **Single API call** | No tools, predictable path | Classifier, summarizer, extractor |
 | **API + tool use** | Tools needed, fixed steps | Research agent, data pipeline |
 | **Agent SDK** | Dynamic decisions, open-ended | Code reviewer, multi-step automation |
-
-Most agents are a single API call or a workflow. The skill won't over-engineer.

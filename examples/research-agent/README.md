@@ -4,7 +4,7 @@ A research agent that takes a topic, searches the web, and produces a structured
 
 **Architecture:** API with tool use — server-side web search + structured output.
 
-This is an example of what `/build-agent` produces. ~80 lines of Python, one dependency.
+~80 lines of Python, one dependency.
 
 ## Run it
 
